@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #imgslider{
+            width:350px;
+            height:300px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <div>
+            <img src="flower1.jpg" alt="flower" id="imgslider">
+        </div>
+    </center>
+    <script>
+        let img=document.getElementById("imgslider");
+        const images=["flower1.jpg","flower2.jpg","flower3.jpg","flower4.jpg","flower5.jpg"]
+        let index=0;
+        setInterval(function(){
+            index++;
+            if(index==images.length){
+                index=0;
+            }
+            img.src=images[index];
+        },1000);
+    </script>
+</body>
+</html>
